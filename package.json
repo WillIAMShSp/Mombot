@@ -1,0 +1,15 @@
+{
+  "name": "mombot",
+  "version": "1.0.0",
+  "description": "An AI agent that ensures you're actively keeping up with yourself",
+  "keywords": [
+    "Productivity"
+  ],
+  "license": "ISC",
+  "author": "Luis Camilo Alvarez Carrau",
+  "type": "commonjs",
+  "main": "agent.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
